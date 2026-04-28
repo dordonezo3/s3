@@ -1,0 +1,66 @@
+
+:root {
+  --color-primario: #3498db;
+  --color-secundario: #2c3e50;
+  --espaciado: 1rem;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+header {
+  background-color: var(--color-secundario);
+  color: white;
+  text-align: center;
+  padding: var(--espaciado);
+}
+
+section {
+  padding: var(--espaciado);
+}
+
+
+#hero {
+  background-color: var(--color-primario);
+  color: white;
+  text-align: center;
+}
+
+
+.btn {
+  background-color: white;
+  color: var(--color-primario);
+  padding: var(--espaciado);
+  border: none;
+  cursor: pointer;
+}
+
+.contenedor {
+  display: flex;
+  flex-direction: column;
+  gap: var(--espaciado);
+}
+
+.card {
+  border: 1px solid #ccc;
+  padding: var(--espaciado);
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--espaciado);
+}
+
+input {
+  padding: var(--espaciado);
+}
+
+
+@media (min-width: 768px) {
+  .contenedor {
+    flex-direction: row;
+  }
+}
